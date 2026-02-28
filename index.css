@@ -1,0 +1,407 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.all {
+    display: grid;
+    grid-template-columns: repeat(4, 250px);
+    grid-template-rows: repeat(4, 333px);
+    grid-template-areas: "cl cl ho ho"
+        "lo po po kk"
+        "nd mx mx kk"
+        "ld kr gi gi ";
+    gap: 0px;
+}
+
+.one {
+    background-color: #fff;
+    grid-area: cl;
+    display: flex;
+    flex-direction: row;
+}
+
+.text-one {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    margin-left: 63px;
+}
+
+.h-one {
+    font-size: 20px;
+    width: 109px;
+    height: 50px;
+    color: darkgrey;
+    text-align: center;
+    margin-top: 7px;
+}
+
+.p-one {
+    font-size: 20px;
+    color: black;
+    width: 125px;
+}
+
+.hh-one {
+
+    width: 199px;
+    color: #afafaf;
+    margin-top: 30px;
+}
+
+.img-one {
+    bottom: -116px;
+    position: relative;
+    width: 146px;
+    height: 218px;
+    left: 51px;
+}
+
+.tow {
+    grid-area: ho;
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+}
+
+.p-tow {
+    color: black;
+}
+
+.h-tow {
+    text-align: center;
+}
+
+.three {
+    background-color: #f05638;
+    grid-area: lo;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.img-three {
+    width: 250px;
+    height: 170px;
+}
+
+.p-three {
+    color: white;
+    text-align: center;
+    font-size: 28px;
+    width: 227px;
+    padding: 5px;
+}
+
+
+.a-three {
+    color: steelblue;
+    text-decoration: none;
+}
+
+.fore {
+    grid-area: po;
+    background-color: aliceblue;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+}
+
+.one-fore {
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding-left: 95px;
+
+}
+
+.p-one-fore {
+    color: #d1c2c2;
+    font-size: 15px;
+    text-decoration: dashed;
+}
+
+.h-one-fore {
+    font-size: 20px;
+    text-align: start;
+    font-family: 'Times New Roman', Times, serif;
+    width: 147px;
+    padding-top: 5px;
+    margin-bottom: -19px;
+}
+
+.img-one-fore {
+    left: -277px;
+    width: 420px;
+    height: 157px;
+    position: relative;
+    bottom: -50px;
+}
+
+
+.tow-for {
+    position: relative;
+    left: -207px;
+    letter-spacing: 1px;
+}
+
+.p-tow-fore {
+    color: #676161;
+    font-size: 15px;
+    width: 164px;
+    padding-top: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.a-toe-fore {
+    color: rgb(18, 128, 224);
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.five {
+    display: grid;
+    grid-area: kk;
+    background-color: #8f76bc;
+    padding: 10px;
+}
+
+.one-five {
+    background-color: #725e97;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+    width: 230px;
+    height: 309px;
+}
+
+.p-one-five {
+    font-size: 10px;
+    width: 70px;
+    height: 21px;
+    background-color: #b0a2cb;
+    border-radius: 24%;
+    text-align: center;
+    padding: 3px;
+    margin-bottom: 32px;
+}
+
+
+.img-one-five {
+    width: 150px;
+    height: 166px;
+}
+
+.div-tow-five {
+    text-align: center;
+    color: antiquewhite;
+    padding: 24px;
+    font-size: 29px;
+}
+
+.div-one-tow {
+    text-align: center;
+    color: #ffffff;
+    padding: 23px;
+}
+
+.h-one-five {
+    color: white;
+    font-family: cursive;
+    height: 25px;
+    font-size: 15px;
+}
+
+.a-tow-five {
+    background-color: yellow;
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    font-size: 24px;
+    padding: 5px;
+    margin: 44px;
+    /* margin-top: -10px; */
+    border-radius: 27%;
+}
+
+.six {
+
+    grid-area: nd;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.img-six {
+    width: 223px;
+    height: 162px;
+    margin-bottom: 9px;
+    position: relative;
+    left: -11px;
+}
+
+.h-six {
+    color: black;
+    letter-spacing: 1px;
+    margin-bottom: 13px;
+    margin-top: 6px;
+    font-size: 15px;
+    text-align: center;
+}
+
+.a-six {
+    font-size: 15px;
+    text-decoration: none;
+    color: rgb(98, 98, 239);
+
+}
+
+.seven {
+    grid-area: mx;
+    background-color: #93b6b7;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.h-seven {
+    font-size: 10px;
+    color: white;
+    background-color: #fa684f;
+    border-radius: 25%;
+    letter-spacing: 1px;
+    text-align: center;
+    padding: 5px;
+    position: relative;
+    left: 14px;
+    top: -30px;
+    width: 85px;
+}
+
+.hh-seven {
+    font-size: 28px;
+    width: 359px;
+    height: 50;
+    color: white;
+    text-align: center;
+    position: relative;
+    left: 66px;
+    bottom: -17px;
+}
+
+.img-seven {
+    width: 365px;
+    height: 150px;
+    position: relative;
+    bottom: -43px;
+    left: 19px;
+
+}
+
+.eight {
+    grid-area: ld;
+    background-color: #38d5f4;
+    /* padding: 2px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.into-eight {
+    top: 20px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #35cfed;
+    border-radius: 83%;
+    padding: 72px;
+    width: 199px;
+    /* position: revert; */
+    top: 10px;
+
+}
+
+.img-eight {
+
+    width: 50px;
+    height: 50px;
+
+}
+
+.h-eight {
+    color: white;
+    font-size: 20px;
+    letter-spacing: 1px;
+    width: 150px;
+    height: 150px;
+    text-align: center;
+}
+
+.nine {
+    grid-area: kr;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.h-nine {
+    background-color: #7bc424;
+    border-radius: 20%;
+    width: 88px;
+    font-size: 10px;
+    height: 20px;
+    text-align: center;
+    padding: 4px;
+    position: revert;
+
+}
+
+.hh-nine {
+
+    font-size: 16px;
+    color: black;
+    text-align: center;
+    width: 292px;
+    margin-top: 42px;
+    margin-left: 3px;
+}
+
+.tean {
+    grid-area: gi;
+    background-color: #2c2c2c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+.img-tean {
+    width: 213px;
+    height: 205px;
+}
+
+.h-tean {
+    font-size: 16px;
+    text-align: center;
+    color: white;
+    margin-left: 39px;
+}
